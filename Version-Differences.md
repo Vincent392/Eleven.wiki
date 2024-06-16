@@ -3,14 +3,15 @@ This is the differences between different versions of Eleven, but not the Change
 **Web Version**
 * Written in JavaScript, so types do not exist
 * GUI is via HTML
-* imports are via ```.```
+* imports are via ```import {} from "./eleven.js"```
 
 **JVM Version**
 * GUI via JavaSwing
-* imports are via import
+* imports are via ```import```
 * not importing ```com.eleven``` breaks the entire language
 
 **Low-Level Version**
 * GUI not included
 * Fastest Version
+* imports are via ```#include```
 * not importing ```eleven.c``` breaks the language
