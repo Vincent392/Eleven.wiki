@@ -1,0 +1,16 @@
+This is the differences between different versions of Eleven, but not the Change Log (see the [releases](https://www.github.com/Vincent392/Eleven/releases))
+
+**Web Version**
+* Written in JavaScript, so types do not exist
+* GUI is via HTML
+* imports are via ```.```
+
+**JVM Version**
+* GUI via JavaSwing
+* imports are via import
+* not importing ```com.eleven``` breaks the entire language
+
+**Low-Level Version**
+* GUI not included
+* Fastest Version
+* not importing ```eleven.c``` breaks the language
