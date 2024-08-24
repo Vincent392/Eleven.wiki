@@ -11,7 +11,7 @@ This is the differences between different versions of Eleven, but not the Change
 * not importing ```com.eleven``` breaks the entire language
 
 **Low-Level Version**
-* GUI not included
+* GUI not included (you van always do SDL2 or GTK+ though)
 * Fastest Version
 * imports are via ```#include```
-* not importing ```eleven.c``` breaks the language
+* not importing ```eleven.h``` breaks the language
